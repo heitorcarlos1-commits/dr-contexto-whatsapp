@@ -34,7 +34,11 @@ siga o pedido do arquivo.
 - **topics**, **jealousy** e **agreements** (os acordos que eles fizeram).
 - **triggers**: o que costuma virar briga e quem sai mais machucado.
 - **cycle**: o ciclo em que os dois caem, mostrando a parte de cada um.
-- **strengths**: o que funciona entre eles. Sempre ache algo real.
+- **strengths**: o que funciona entre eles, de 3 a 6 itens concretos (como demonstram carinho, como se apoiam, do que
+  riem juntos, como fazem as pazes). Leia os momentos bons com o mesmo cuidado dos conflitos. O `summary` e o
+  `promptSummary` começam pelo que une os dois e só depois dizem o que pesa, e a `timeline` traz marcos bons junto com
+  as brigas. Os dias tensos servem para apontar o que melhorar, não são o resumo da relação: quem ler não pode sair
+  achando que o casal só briga, a não ser que as conversas mostrem isso.
 - **timeline**: até 12 marcos (mudança, viagem, briga grande, reconciliação…).
 - **areas**: o que está em volta do casal, para cada um ("person" = o nome) e para os dois juntos ("os dois").
   - Áreas possíveis: trabalho, dinheiro, vida social, família, saúde, casa e rotina, projetos e estudos, lazer.
