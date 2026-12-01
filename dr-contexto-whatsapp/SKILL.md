@@ -66,8 +66,14 @@ siga o pedido do arquivo.
 | people[].fightLink | nunca, as_vezes, frequente |
 | people[].impact, areas[].effect | ajuda, neutro, pesa |
 | areas[].area | trabalho, dinheiro, social, familia, saude, casa, projetos, lazer |
-| problems[].kind | dinheiro, dialogo, confianca, dedicacao_excessiva, falta_de_atencao, cobranca_em_excesso, fofoca, familia_interferindo, falta_de_planejamento, ciume, trabalho, outro |
+| problems[].kind | dinheiro, dialogo, confianca, dedicacao_excessiva, falta_de_atencao, cobranca_em_excesso, fofoca, familia_interferindo, falta_de_planejamento, ciume, trabalho, agressividade, ameaca_de_termino, futuro, outro (o que não couber: outro, explicado no summary) |
 | problems[].trend | subindo, estavel, caindo |
+
+Use as chaves da tabela, sem acento, e não os rótulos ("saude", não "saúde"; "social", não "vida social"). Um valor
+fora da lista pode fazer o item sumir do mapa do app.
+
+Se o arquivo disser que é um RECORTE (conversa grande demais), leve em conta que o período mais antigo aparece só em
+parte, pelos dias mais tensos, e não tire conclusões sobre a evolução de longo prazo só com isso.
 
 ## Formato da resposta
 
