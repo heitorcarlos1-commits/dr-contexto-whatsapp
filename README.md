@@ -25,3 +25,7 @@ A skill não guarda nenhuma conversa nem dado de ninguém: são só as instruç�
 O mediador é imparcial: não decide quem tem razão e usa a mesma régua para os dois. Se houver sinais de violência,
 ameaça, medo ou controle, o contexto sai marcado com `safetyConcern` e os campos que poderiam ser usados contra quem
 está com medo ficam vazios.
+
+## Licença
+
+MIT — pode usar, copiar e adaptar, mantendo o aviso de copyright (veja `LICENSE`).
